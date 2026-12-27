@@ -1,0 +1,58 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "eval": "node --env-file=.env.local scripts/eval-translate.mjs",
+    "smoke:home": "node scripts/smoke-home.mjs",
+    "smoke:frame": "node scripts/smoke-frame.mjs",
+    "smoke:review": "node scripts/smoke-review.mjs",
+    "smoke:check": "node scripts/smoke-check.mjs",
+    "smoke:read": "node scripts/smoke-read.mjs",
+    "smoke:share": "node --env-file=.env.local scripts/smoke-share.mjs",
+    "smoke:share-screen": "node scripts/smoke-share-screen.mjs",
+    "smoke:upload": "node --env-file=.env.local scripts/smoke-upload.mjs",
+    "smoke:realtime": "node scripts/smoke-realtime.mjs",
+    "smoke:seek": "node scripts/smoke-seek.mjs",
+    "smoke:progress": "node scripts/smoke-progress.mjs",
+    "smoke:session": "node scripts/smoke-session.mjs",
+    "smoke:sign": "node scripts/smoke-sign.mjs",
+    "smoke:write": "node scripts/smoke-write.mjs",
+    "spike:batch": "node --env-file=.env.local scripts/spike-batch-url.mjs",
+    "audit": "node scripts/audit.mjs",
+    "watch:credit": "node --env-file=.env.local scripts/credit-watch.mjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "3.0.1",
+    "fix-webm-duration": "^1.0.6",
+    "idb": "^8.0.4",
+    "mediabunny": "1.66.8",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "axe-core": "^4.14.1",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "fake-indexeddb": "^6.2.9",
+    "playwright": "^1.66.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

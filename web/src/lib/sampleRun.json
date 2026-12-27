@@ -1,0 +1,58 @@
+{
+  "about": "REAL: what IRIS 5 returned for one recording. Made by scripts/make-sample.mjs. Do not change a word by hand.",
+  "date": "2026-12-27",
+  "models": {
+    "final": "iris.5.view",
+    "interim": "iris.5.glance",
+    "second": "iris.5.gaze"
+  },
+  "jobs": [
+    "slrtx_55b2ba2d272142f099a36262d0bfed1c"
+  ],
+  "video": {
+    "src": "/sample/story.mp4",
+    "durationMs": 16667,
+    "width": 664,
+    "height": 498
+  },
+  "pages": [
+    {
+      "startMs": 0,
+      "endMs": 4032,
+      "still": "/sample/page-1.jpg",
+      "irisText": "My dog Rocky escaped.",
+      "segmentIds": [
+        "seg_3e9c64cc23ca40a4a3bf33832b8f8b25"
+      ]
+    },
+    {
+      "startMs": 3765,
+      "endMs": 8032,
+      "still": "/sample/page-2.jpg",
+      "irisText": "We looked for her on Maple Lane.",
+      "irisAgain": "We're looking for her in Maple Lane.",
+      "segmentIds": [
+        "seg_64cec399b77c4ea9ac8a60bab9539870"
+      ]
+    },
+    {
+      "startMs": 8832,
+      "endMs": 12832,
+      "still": "/sample/page-3.jpg",
+      "irisText": "My cousin Thea found her under the bridge.",
+      "irisAgain": "My cousin Thea found him under the bridge.",
+      "segmentIds": [
+        "seg_5841d2ad57b34513b5edf447874475c6"
+      ]
+    },
+    {
+      "startMs": 14432,
+      "endMs": 16667,
+      "still": "/sample/page-4.jpg",
+      "irisText": "Now Rocky is sleeping in my room.",
+      "segmentIds": [
+        "seg_bf1754fe4da74f3693e5c39565be5b4e"
+      ]
+    }
+  ]
+}

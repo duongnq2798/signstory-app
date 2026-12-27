@@ -1,0 +1,8 @@
+# Only the app goes to Vercel (the project's Root Directory is web).
+/*
+!/web
+/web/.audit
+/web/.next
+/web/node_modules
+/web/scripts
+.env*.local

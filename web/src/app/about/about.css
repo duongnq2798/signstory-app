@@ -1,0 +1,144 @@
+/* About: paper only, one column. */
+@layer components {
+  .about {
+    --column: 40rem !important; /* the width of Screen is a utility */
+    font-size: 1.125rem;
+    line-height: 1.5;
+    padding-bottom: 4rem;
+
+    > h1 {
+      margin-top: clamp(1.5rem, 6svh, 3.5rem);
+      margin-left: -0.03em;
+      font: 600 clamp(2.5rem, 7vw, 4.25rem) / 0.98 var(--type-book);
+      letter-spacing: -0.03em;
+    }
+
+    > .about-lead {
+      margin-top: 1.5rem;
+      font-size: 1.25rem;
+    }
+
+    > .about-on {
+      margin-top: 3rem;
+    }
+
+    > section {
+      margin-top: clamp(2.5rem, 7svh, 3.5rem);
+    }
+
+    h2 {
+      font-size: 1.5rem;
+    }
+
+    code {
+      font: inherit;
+      font-weight: 600;
+    }
+  }
+
+  /* One sheet, from the pencil to the ink. */
+  .about-lines {
+    margin-block: 1.25rem;
+    padding: 1.25rem var(--in);
+    background: var(--surface);
+    border: 1px solid var(--line);
+
+    > li + li {
+      margin-top: 1.25rem;
+    }
+  }
+
+  .how-far {
+    width: 100%;
+    margin-top: 2rem;
+    border-collapse: collapse;
+    font-size: 1rem;
+    line-height: 1.35;
+    text-align: left;
+
+    caption {
+      padding-bottom: 0.5rem;
+      font-size: 1.25rem;
+      font-weight: 600;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 0.75rem 1rem 0.75rem 0;
+      font-weight: 400;
+      vertical-align: top;
+    }
+
+    th {
+      font-weight: 600;
+    }
+
+    tr {
+      border-top: 1px solid var(--line-strong);
+    }
+
+    thead tr {
+      border-top: 0;
+    }
+
+    @media (width >= 40rem) {
+      table-layout: fixed;
+
+      th:first-child,
+      thead td {
+        width: 21%;
+      }
+
+      .how-far-place {
+        display: none;
+      }
+    }
+
+    /* Each row is a short list, with the place in front of every line. */
+    @media (width < 40rem) {
+      &,
+      caption,
+      tbody,
+      tr,
+      th,
+      td {
+        display: block;
+      }
+
+      thead {
+        display: none;
+      }
+
+      tr {
+        padding-block: 0.75rem;
+      }
+
+      th,
+      td {
+        padding: 0.2rem 0;
+      }
+
+      td {
+        display: grid;
+        grid-template-columns: 6.5rem minmax(0, 1fr);
+      }
+
+      .how-far-place {
+        color: var(--soft);
+      }
+    }
+  }
+
+  .how-far-cell {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .how-far-dot {
+    flex: none;
+    width: 0.875rem;
+    height: 0.875rem;
+    margin-top: 0.22em;
+  }
+}
